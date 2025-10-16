@@ -2,7 +2,7 @@ Feature: Send an email using Gmail
 
   Background: 
     Given When launch "<browsername>" browser
-    And Enter URL "<url>" in browser and maximize browser window
+   When Enter URL "https://www.google.co.in" in browser and maximize browser window
     And Wait for "<waittime>" seconds
 
   @Login
@@ -15,7 +15,7 @@ Feature: Send an email using Gmail
 
     Examples: 
       | browsername | url                     | waittime | email                     | password |
-      | chrome      | https://mail.google.com |       20 | jhansi.jaanu191@gmail.com | yourpass |
+      | chrome      | https://mail.google.com |       2000 | jhansi.jaanu191@gmail.com | yourpass |
 
   @Compose
   Scenario Outline: Compose and send a new email

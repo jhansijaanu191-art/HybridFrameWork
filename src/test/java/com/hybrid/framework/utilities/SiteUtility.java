@@ -121,7 +121,7 @@ package com.hybrid.framework.utilities;
 			driver.findElement(By.xpath(locator)).click();
 		}
 		
-		
+	
 		
 	}
 

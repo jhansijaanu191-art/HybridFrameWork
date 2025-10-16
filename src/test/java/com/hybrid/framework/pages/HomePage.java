@@ -25,32 +25,34 @@ public class HomePage {
 	//operator for webelements
 	
 	public void clickOnComposeButton() {
-	
-	if (ComposeButton.isDisplayed()) 
-	{
-		System.out.println("Compose button is displayed");
-		if(ComposeButton.isEnabled()) {
-			System.out.println("Compose button is not enabled");
-			if(ComposeButton.isSelected()) {
-				System.out.println("Compose button is not selected");
-			}
-			else {
-				System.out.println("Compose button is not selected");
-			}
-		}
-		else {
-			System.out.println("Compose button is not disabled");
-		}
-	}
-	else {
-		System.out.println("Compose button is not displayed");
+		ComposeButton.click();
 	}
 	
-
-	}
+//	if (ComposeButton.isDisplayed()) 
+//	{
+//		System.out.println("Compose button is displayed");
+//		if(ComposeButton.isEnabled()) {
+//			System.out.println("Compose button is not enabled");
+//			if(ComposeButton.isSelected()) {
+//				System.out.println("Compose button is not selected");
+//			}
+//			else {
+//				System.out.println("Compose button is not selected");
+//			}
+//		}
+//		else {
+//			System.out.println("Compose button is not disabled");
+//		}
+//	}
+//	else {
+//		System.out.println("Compose button is not displayed");
+//	}
+//	
+//
+//	}
 	
 	
-	
+		
 	
 	
 	
