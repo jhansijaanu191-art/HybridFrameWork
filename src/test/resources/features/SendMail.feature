@@ -1,7 +1,6 @@
-
 Feature: Send an email using Gmail
 
-  Background:
+  Background: 
     Given When launch "<browsername>" browser
     And Enter URL "<url>" in browser and maximize browser window
     And Wait for "<waittime>" seconds
@@ -14,9 +13,9 @@ Feature: Send an email using Gmail
     And Click on Next button in password page
     Then Verify Gmail home page is displayed
 
-    Examples:
-      | browsername | url                     | waittime | email                  | password   |
-      | chrome      | https://mail.google.com | 20       | jhansi.jaanu191@gmail.com     | yourpass   |
+    Examples: 
+      | browsername | url                     | waittime | email                     | password |
+      | chrome      | https://mail.google.com |       20 | jhansi.jaanu191@gmail.com | yourpass |
 
   @Compose
   Scenario Outline: Compose and send a new email
@@ -28,9 +27,9 @@ Feature: Send an email using Gmail
     And Click on Send button
     Then Verify email is sent successfully
 
-    Examples:
-      | toaddress             | subject              | message                     |
-      | Kranthisai85@gmail.com    | Automation Testing   | This is a test email sent using Selenium. |
+    Examples: 
+      | toaddress              | subject            | message                                   |
+      | Kranthisai85@gmail.com | Automation Testing | This is a test email sent using Selenium. |
 
   @Logout
   Scenario Outline: Logout from Gmail
@@ -38,9 +37,6 @@ Feature: Send an email using Gmail
     And Click on Sign out button
     Then Verify user is logged out successfully
 
-    Examples:
+    Examples: 
       | browsername | url                     | waittime |
-      | chrome      | https://mail.google.com | 20       |
- 
-      
-    
+      | chrome      | https://mail.google.com |       20 |
